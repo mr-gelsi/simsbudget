@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIMS Budget Bank</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B2545'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='%23C9A227' font-family='Georgia' font-weight='bold'>$</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Login -->
+<div id="login" class="login-page hidden">
+  <div>
+    <form class="login-card" id="loginForm">
+      <div class="brand"><div class="brand-mark">$</div><div>SIMS Budget Bank<small>Student Login</small></div></div>
+      <p>Log in to build your monthly budget and watch your money grow.</p>
+      <div class="form-row">
+        <label for="code">Class code</label>
+        <input class="text-input" id="code" autocomplete="off" autocapitalize="characters" required>
+      </div>
+      <div class="form-row">
+        <label for="sid">Student ID</label>
+        <input class="text-input" id="sid" type="password" autocomplete="current-password" required>
+      </div>
+      <div class="error" id="loginErr"></div>
+      <button class="btn" style="width:100%">Log in</button>
+    </form>
+    <div class="login-foot"><a href="teacher.html">Teacher login</a></div>
+  </div>
+</div>
+
+<!-- App -->
+<div id="app" class="hidden">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><div class="brand-mark">$</div><div>SIMS Budget Bank<small>Personal Banking</small></div></div>
+      <nav class="nav" id="nav">
+        <button data-view="dashboard" class="active">Dashboard</button>
+        <button data-view="budget">My Budget</button>
+        <button data-view="bank">Bank Account</button>
+      </nav>
+      <div class="who"><span class="save-state" id="saveState"></span><span id="whoName"></span><button class="btn sm gold" id="logout">Log out</button></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="view-dashboard"></section>
+    <section id="view-budget" class="hidden"></section>
+    <section id="view-bank" class="hidden"></section>
+  </main>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
