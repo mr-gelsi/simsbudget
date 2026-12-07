@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIMS Budget Bank — Teacher</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B2545'/><text x='16' y='23' font-size='19' text-anchor='middle' fill='%23C9A227' font-family='Georgia' font-weight='bold'>$</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="login" class="login-page hidden">
+  <div>
+    <form class="login-card" id="loginForm">
+      <div class="brand"><div class="brand-mark">$</div><div>SIMS Budget Bank<small>Teacher Back Office</small></div></div>
+      <p>Manage students, prices and paydays.</p>
+      <div class="form-row"><label for="pw">Teacher password</label><input class="text-input" id="pw" type="password" required></div>
+      <div class="error" id="loginErr"></div>
+      <button class="btn" style="width:100%">Log in</button>
+    </form>
+    <div class="login-foot"><a href="index.html">Student login</a></div>
+  </div>
+</div>
+
+<div id="app" class="hidden">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand"><div class="brand-mark">$</div><div>SIMS Budget Bank<small>Teacher Back Office</small></div></div>
+      <nav class="nav" id="nav">
+        <button data-view="students" class="active">Students</button>
+        <button data-view="upload">Upload Roster</button>
+        <button data-view="settings">Prices &amp; Rates</button>
+        <button data-view="payday">Payday</button>
+      </nav>
+      <div class="who"><button class="btn sm gold" id="logout">Log out</button></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="view-students"></section>
+    <section id="view-upload" class="hidden"></section>
+    <section id="view-settings" class="hidden"></section>
+    <section id="view-payday" class="hidden"></section>
+  </main>
+</div>
+<div id="modalRoot"></div>
+
+<script type="module" src="teacher.js"></script>
+</body>
+</html>
